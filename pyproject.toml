@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icalab"
+version = "1.0.0"
+description = "Blind source separation from first principles in NumPy: FastICA, extended Infomax, JADE, AMUSE and SOBI"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+icalab = "icalab.__main__:main"
+
+[tool.setuptools]
+packages = ["icalab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
